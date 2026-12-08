@@ -1,0 +1,2 @@
+# TODO(manual): sustituir pub-XXXXXXXXXXXXXXXX por tu ID de editor de AdMob (Ajustes > Información de la cuenta)
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
